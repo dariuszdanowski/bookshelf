@@ -32,3 +32,18 @@ Współrzędne `[x1, y1, x2, y2]` w 0..1, **top-left origin**, względem PEŁNEG
 | `04-shelf-dariusz.json` | landscape | shelf | ZGODNA (referencyjna; ten sam obraz co 01) |
 | `02-mixed.json` | portrait | stack+shelf | ZGODNA (y2 = dół grzbietu) |
 | `03-bed-nonshelf.json` | portrait | none | ZGODNA (axis-aligned, IoU orientacyjne) |
+
+## Korekta tytułów 2026-12-21 ([#186](https://github.com/dariuszdanowski/bookshelf/issues/186))
+
+Tytuły i autorzy sprawdzone na zdjęciach w pełnej rozdzielczości. Ramki bez zmian, poza `02` poz. 5.
+
+- `02-mixed.json`: tytuły poz. 6–11 były przesunięte o dwie pozycje względem ramek (brakowało
+  *Lotnik* i *Przewoźnik*, w ich miejscu „nieznany”); Faber zamiast „Fader”; poz. 5 to *Grim. Pieczęć
+  ognia* (Gesa Schwartz), ramka od górnej krawędzi grzbietu.
+- `03-bed-nonshelf.json`: *Siewcy koszmarów*, *Szalej i srebro* (T. Kingfisher), *Sny z Donlonu*;
+  dodana okładka w tle z czytelnym tytułem (poz. 1, pole `visibility`).
+- `01`/`04`: *Toast za odważnych* (Magdalena Jędrysek), autorzy Paula Uzarek, Franciszek M. Piątkowski.
+- Autor zawsze w polu `author` (`null`, gdy niewidoczny), nie w nawiasie w tytule.
+
+Liczby w `results.md`, `identity-test-results.md` i `selftest-*.md` policzono na wzorcu sprzed korekty —
+recall tytułów był tam zaniżony (trafne odczyty liczyły się jako pomyłki). Nie przeliczano ich wstecz.
