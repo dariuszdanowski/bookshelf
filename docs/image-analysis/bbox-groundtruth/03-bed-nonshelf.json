@@ -1,14 +1,15 @@
 {
   "photo_id": "9cdbe5eb-e837-4a63-8c8d-ed035e855891",
   "type": "none",
-  "note": "Ground-truth z ręcznych korekt usera (2026-06-08). NON-SHELF — książki leżą na kanapie/łóżku ukośnie. Zdjęcie portretowe EXIF-rotated 90° CW do display. Wszystkie 6 książek to poziome pasy z ukosem (quad zamiast prostokąta). Anotacja bbox = axis-aligned obrys (obejmuje ukos). IoU na tym zdjęciu traktować jako orientacyjne — obiekty przechylone, bbox axis-aligned nie jest ciasny. y1 rosnące od góry (mniejsza y = wyżej w obrazie).",
+  "note": "Ground-truth z ręcznych korekt usera (2026-06-08). NON-SHELF — książki leżą na kanapie/łóżku ukośnie. Zdjęcie portretowe EXIF-rotated 90° CW do display. Wszystkie 6 książek stosu to poziome pasy z ukosem (quad zamiast prostokąta). Anotacja bbox = axis-aligned obrys (obejmuje ukos). IoU na tym zdjęciu traktować jako orientacyjne — obiekty przechylone, bbox axis-aligned nie jest ciasny. y1 rosnące od góry (mniejsza y = wyżej w obrazie). KOREKTA 2026-12-21 (#186): tytuły sprawdzone na pełnej rozdzielczości — Siewcy koszmarów (nie Kucharz), T. Kingfisher to autorka Szalej i srebro, Sny z Donlonu (Kubasiewicz) to osobna książka; dodana poz. 1 = okładka w tle z czytelnym tytułem (Wszystko, czego szukasz, znajdziesz w bibliotece, autor niewidoczny), pozostałe pozycje przesunięte o 1, ramki bez zmian. Inne przedmioty w tle (zielona i różowe książki po prawej) bez czytelnego tytułu — nieanotowane.",
   "image_aspect_ratio": 0.462,
   "detections": [
-    { "position": 1, "title": "Pożeracze książek (okładka face-on lub grzbiet Bekman)", "orientation": "horizontal", "surface": "none", "bbox": [0.104, 0.372, 0.920, 0.452] },
-    { "position": 2, "title": "Kucharz koszmarów / ciemny grzbiet", "orientation": "horizontal", "surface": "none", "bbox": [0.080, 0.418, 0.858, 0.500] },
-    { "position": 3, "title": "Necrovet (Gajzler)", "orientation": "horizontal", "surface": "none", "bbox": [0.204, 0.455, 0.917, 0.573] },
-    { "position": 4, "title": "T. Kingfisher", "orientation": "horizontal", "surface": "none", "bbox": [0.110, 0.499, 0.822, 0.620] },
-    { "position": 5, "title": "Szalej i Srebro / Sny z Domionu (Kubasiewicz)", "orientation": "horizontal", "surface": "none", "bbox": [0.092, 0.570, 0.803, 0.645] },
-    { "position": 6, "title": "Alter Ego (Wójtowicz)", "orientation": "horizontal", "surface": "none", "bbox": [0.157, 0.593, 0.823, 0.681] }
+    { "position": 1, "title": "Wszystko, czego szukasz, znajdziesz w bibliotece", "author": null, "orientation": "horizontal", "surface": "none", "visibility": "okładka w tle za stosem, częściowo zasłonięta", "bbox": [0.280, 0.152, 0.745, 0.256] },
+    { "position": 2, "title": "Pożeracze książek", "author": "Jennifer Chambliss Bertman", "orientation": "horizontal", "surface": "none", "bbox": [0.104, 0.372, 0.920, 0.452] },
+    { "position": 3, "title": "Siewcy koszmarów", "author": "Martyna Raduchowska", "orientation": "horizontal", "surface": "none", "bbox": [0.080, 0.418, 0.858, 0.500] },
+    { "position": 4, "title": "Necrovet. Hodowla istot chimerycznych", "author": "Joanna W. Gajzler", "orientation": "horizontal", "surface": "none", "bbox": [0.204, 0.455, 0.917, 0.573] },
+    { "position": 5, "title": "Szalej i srebro", "author": "T. Kingfisher", "orientation": "horizontal", "surface": "none", "bbox": [0.110, 0.499, 0.822, 0.620] },
+    { "position": 6, "title": "Sny z Donlonu", "author": "Magdalena Kubasiewicz", "orientation": "horizontal", "surface": "none", "bbox": [0.092, 0.570, 0.803, 0.645] },
+    { "position": 7, "title": "Alter Ego", "author": "Milena Wójtowicz", "orientation": "horizontal", "surface": "none", "bbox": [0.157, 0.593, 0.823, 0.681] }
   ]
 }
